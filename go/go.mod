@@ -1,3 +1,3 @@
-module github.com/argus-captcha/argus/secrets-scan/go
+module github.com/Argus-Lib/argus/secrets-scan/go
 
 go 1.21
