@@ -1,6 +1,6 @@
 # secrets-scan — committed-secret detection
 
-> Part of the [Argus](../README.md) security family.
+> Part of the [Argus](https://github.com/Argus-Lib) security family.
 
 Detects secrets in source, logs, and CI artifacts via **vendor patterns** (AWS,
 GitHub, Slack, Google, Stripe, JWT, private keys, bearer tokens) plus **Shannon
